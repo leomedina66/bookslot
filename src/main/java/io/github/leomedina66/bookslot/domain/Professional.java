@@ -11,7 +11,7 @@ public class Professional {
             throw new IllegalArgumentException("Name cannot be null or blank");
         }
         if (phone == null || !phone.matches("^[0-9]{10,11}$")) {
-            throw new IllegalArgumentException("Phone cannot be null");
+            throw new IllegalArgumentException("Phone must have 10 or 11 digits");
         }
         if (email != null && !isValidEmail(email)) {
             throw new IllegalArgumentException("Invalid email address");
